@@ -462,10 +462,10 @@ You get 24 vacation days per year.
 ```
 
 ---
-## 6. Deep-Dive Code Breakdown (`filtered_rag.py`)
+## 6. Deep-Dive Code Breakdown (`quadrantfull.py`)
 
 ### Part 1–2: Imports, Environment & Qdrant Connection
-* **New imports vs. Episode 15:** Adds `Filter`, `FieldCondition`, `MatchValue`, `MatchAny`, and `PayloadSchemaType` from `qdrant_client.models`, plus Python's built-in `json` module.
+* **New imports vs. period 14:** Adds `Filter`, `FieldCondition`, `MatchValue`, `MatchAny`, and `PayloadSchemaType` from `qdrant_client.models`, plus Python's built-in `json` module.
   * *(Note: `MatchAny` is imported here for multi-value `OR` matching, though it isn't used in the current filter yet.)*
 * **`load_dotenv()` & `QdrantClient`:** Loads `QDRANT_URL`, `QDRANT_API_KEY`, and `GROQ_API_KEY` from `.env` and connects to your Qdrant Cloud cluster.
 
