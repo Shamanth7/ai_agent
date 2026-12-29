@@ -88,5 +88,3 @@ Guardrails are **not 100% foolproof**—clever prompts (prompt injections/jailbr
 | **Eval** | Is the system working overall? | Test cases, pass/fail accuracy, cost checks *(Match Win/Loss)* |
 | **Observability** | Where and why did a failure happen? | Logs (single line), Spans (5 details per call), Traces (full task) *(Ball / Over / Match)* |
 | **Guardrails** | How do we block misuse and attacks? | Security rules, scope limits, permission checks *(Highway Railing)* |
-
-*(Hands-on implementation and stress-testing of Eval, Observability, and Guardrails are covered in the upcoming sessions.)*

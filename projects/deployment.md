@@ -74,4 +74,4 @@ Deploying an AI system uses the same servers and scaling concepts, but introduce
 
 ## 5. Next Steps
 
-In the upcoming sessions, these concepts will be put into practice by deploying a live application (such as on **Render**) so you can experience deployment hands-on.
+In the upcoming, these concepts will be put into practice by deploying a live application (such as on **Render**) so you can experience deployment hands-on.
